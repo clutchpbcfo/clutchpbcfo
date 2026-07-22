@@ -1,14 +1,65 @@
-### Christian "Clutch" Larios
+<p align="center">
+  <a href="https://clutch.novex.finance">
+    <img src="./assets/clutch-github-header.png" alt="Clutch - Builder of Novex" width="100%" />
+  </a>
+</p>
 
-Builder + crypto-native growth operator. I take projects from a cold start to momentum, then ship the product underneath them.
+<p align="center">
+  <strong>I build systems that can prove what they did.</strong><br />
+  Trader infrastructure · agent controls · products that survive contact with real users
+</p>
 
-**What I build**
-- 🤖 Agent systems. A two-agent ops stack (cloud reasoner + Mac gateway) that runs paid APIs unattended on cron. Reusable skills: [hermes-skills](https://github.com/clutchpbcfo/hermes-skills).
-- 💸 Onchain payment rails. Non-custodial USDC escrow on Base (server-signed settlement, multisig) plus an in-app gem ledger with hard spend caps. Spend-layer dogfood: [floe-guard-stak-demo](https://github.com/clutchpbcfo/floe-guard-stak-demo).
-- 🎮 Shipped products. 8 games and an iOS app live on the App Store, built solo. The arcade: [INSERT COIN](https://github.com/clutchpbcfo/arcade-shell).
+<p align="center">
+  <a href="https://clutch.novex.finance">Proof Hub</a> ·
+  <a href="https://novex.finance">Novex</a> ·
+  <a href="https://reachfi.network">ReachFi</a> ·
+  <a href="https://x.com/ClutchPBCFO">@ClutchPBCFO</a>
+</p>
 
-**Background:** 20 years in sales and founder roles. Built a company to 50 people and exited in 2022. Now full-time on agents and onchain rails.
+## One builder. Three proof layers.
 
-**Stack:** TypeScript / Node · Python · React / Next · Cloudflare Workers · Vercel · Redis · Base / Solana / EVM · USDC / x402 · MCP / LLM agents
+| Layer | What it proves | Enter |
+| --- | --- | --- |
+| **Novex** | The flagship product thesis: trader context, risk, education and execution in one system. | [novex.finance](https://novex.finance) |
+| **Public engineering** | External pull requests, agent controls and reproducible safety receipts. | [Inspect the work](#selected-public-proof) |
+| **ReachFi** | The arcade and product floor, where experiments have to load, play and ship. | [reachfi.network](https://reachfi.network) |
 
-🌐 [reachfi.network](https://reachfi.network) · 𝕏 [@ClutchPBCFO](https://x.com/ClutchPBCFO)
+## Selected public proof
+
+| Repository | Receipt |
+| --- | --- |
+| [hyperagent-codex-bridge](https://github.com/clutchpbcfo/hyperagent-codex-bridge) | Routes Codex reasoning through named Hyperagent agents and credits while preserving local tools, approvals and sandboxing. |
+| [goat-spend-guard](https://github.com/clutchpbcfo/goat-spend-guard) | Concurrency-safe AI-agent spend accounting with 15 safety tests. |
+| [twin-governed-mcp](https://github.com/clutchpbcfo/twin-governed-mcp) | Least-privilege MCP boundary with governed runner receipts. |
+| [floe-guard-stak-demo](https://github.com/clutchpbcfo/floe-guard-stak-demo) | Reproduces a budget-guard race and demonstrates the reserve/settle fix behind an external contribution. |
+| [hermes-skills](https://github.com/clutchpbcfo/hermes-skills) | Reusable agent skills used in daily operations. |
+| [arcade-shell](https://github.com/clutchpbcfo/arcade-shell) | The public shell for the ReachFi arcade and its shipped game experiments. |
+
+## Build principles
+
+```text
+permissions before autonomy
+receipts before claims
+hard stops before scale
+live URLs before launch threads
+```
+
+## Working stack
+
+TypeScript / Node · Python · React / Next.js · Cloudflare Workers · Vercel · Base / Solana / EVM · MCP / agent systems
+
+## Current signal
+
+- Building **Novex** as the flagship trader system.
+- Publishing public engineering work with reproducible receipts.
+- Shipping games and product experiments through **ReachFi**.
+- Maintaining a public proof hub at [clutch.novex.finance](https://clutch.novex.finance).
+
+<p align="center">
+  <img src="./assets/clutch-pizza-sat-mark.png" alt="Clutch pizza-sat mark" width="92" />
+</p>
+
+<p align="center">
+  <strong>Clutch</strong><br />
+  Builder of Novex
+</p>
