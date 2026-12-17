@@ -13,14 +13,14 @@
   <a href="https://clutch.novex.finance">Proof Hub</a> ·
   <a href="https://novex.finance">Novex</a> ·
   <a href="https://reachfi.network">ReachFi</a> ·
-  <a href="https://x.com/ClutchPBCFO">@ClutchPBCFO</a>
+  <a href="https://x.com/ClutchCatchem">@ClutchCatchem</a>
 </p>
 
 ## One builder. Three proof layers.
 
 | Layer | What it proves | Enter |
 | --- | --- | --- |
-| **Novex** | The flagship product thesis: trader context, risk, education and execution in one system. | [novex.finance](https://novex.finance) |
+| **Novex** | The flagship product thesis: trader context, risk, education and execution in one system. Live on Hyperliquid. | [novex.finance](https://novex.finance) |
 | **Public engineering** | External pull requests, agent controls and reproducible safety receipts. | [Inspect the work](#selected-public-proof) |
 | **ReachFi** | The arcade and product floor, where experiments have to load, play and ship. | [reachfi.network](https://reachfi.network) |
 
@@ -46,11 +46,14 @@ live URLs before launch threads
 
 ## Working stack
 
-TypeScript / Node · Python · React / Next.js · Cloudflare Workers · Vercel · Base / Solana / EVM · MCP / agent systems
+TypeScript / Node · Python · React / Next.js · Cloudflare Workers · Vercel · Hyperliquid · Base / Solana / EVM · MCP / agent systems
+
+Model-agnostic AI: Grok · ChatGPT · Claude · open-weight models · Hermes · MCP
 
 ## Current signal
 
-- Building **Novex** as the flagship trader system.
+- Building **Novex** as the flagship trader system, now live on Hyperliquid.
+- Running model-agnostic agent workflows across Grok, ChatGPT, Claude, open-weight models and Hermes, connected through MCP.
 - Publishing public engineering work with reproducible receipts.
 - Shipping games and product experiments through **ReachFi**.
 - Maintaining a public proof hub at [clutch.novex.finance](https://clutch.novex.finance).
